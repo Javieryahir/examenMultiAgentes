@@ -1,0 +1,101 @@
+## Unity generated files and folders
+# Build results
+/Temp/
+/Obj/
+/Build/
+/Library/
+/Logs/
+/MemoryCaptures/
+
+# Unity generated caches
+# Asset meta data (these should NOT be ignored if using a team)
+# If you are working alone or do not want to track them, uncomment the line below:
+#/Asset/
+# But usually you want the meta data:
+# *.meta
+
+# Visual Studio / Rider / other IDE
+.vs/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.opendb
+*.VC.db
+
+# Autosave and other temporary files
+*/.DS_Store
+*.tmp
+*.bak
+*.orig
+*~
+*#
+Thumbs.db
+ehthumbs.db
+
+# Unity specific files
+# ReSharper / Code Analysis files
+/Assembly-CSharp.csproj
+/Assembly-CSharp-Editor.csproj
+/Assembly-UnityScript.unityproj
+/Assembly-UnityScript-Editor.unityproj
+/Assembly-Boo.booproj
+/Assembly-Boo-Editor.booproj
+
+# Packages
+/Packages/
+/Packages-lock.json
+
+# Standard Assets
+/Standard Assets/
+
+# Terrain data files
+*.terrain
+
+# Input System generated files
+/ProjectSettings/InputManager.asset
+
+# Baked lightmaps (can be huge)
+# You should commit your lightmaps if your scene relies on them.
+# If you want to ignore them (for faster sync/smaller repo), uncomment the line below:
+# /Assets/Scenes/LightmapData/
+
+# GI Cache
+/GiCache/
+
+# Crash Report Files
+/CrashReports/
+
+# Documentation Builds (if you are generating docs)
+/Docs/
+
+# VR/AR Specific
+/Assets/Oculus/
+/Assets/Vuforia/
+
+# Test Runner results
+/TestResults/
+
+# Editor-specific settings
+/ProjectSettings/ProjectSettings.asset
+
+# Project-specific logs
+/Logs/
+
+# Android build specific
+/ExportedObj/
+/Android/**/
+/Temp/gradleOut/
+
+# iOS build specific
+/iOSBuild/
+
+# WebGL build specific
+/WebGLBuild/
